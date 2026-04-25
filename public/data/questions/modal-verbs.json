@@ -1,0 +1,91 @@
+{
+  "category": "modal-verbs",
+  "title": "Modalni glagoli",
+  "intro": "Modalni glagoli (können, müssen, wollen, dürfen, sollen, mögen) menjaju samoglasnik u jednini i ne dobijaju -t u 3. licu jednine.",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich ___ Deutsch sprechen. (können)",
+      "options": ["kann", "kannst", "können"],
+      "answer": "kann",
+      "hint": "Modalni: ich i er/sie/es imaju ISTI oblik bez nastavka.",
+      "rule": "Modalni glagoli: ich kann = er kann (bez -t)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Du ___ jetzt nach Hause gehen. (müssen)",
+      "options": ["muss", "musst", "müsst"],
+      "answer": "musst",
+      "hint": "müssen menja ü → u u jednini. Du dobija -st.",
+      "rule": "müssen: ich muss, du musst, er muss, wir müssen."
+    },
+    {
+      "type": "fill",
+      "prompt": "Er ___ ein Eis. (wollen)",
+      "answer": "will",
+      "accept": ["will"],
+      "hint": "wollen menja o → i u jednini. 3. lice bez -t: er will.",
+      "rule": "wollen: ich will, du willst, er will."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wir ___ heute schwimmen gehen. (dürfen)",
+      "options": ["darf", "dürft", "dürfen"],
+      "answer": "dürfen",
+      "hint": "Plural ostaje u infinitivu — dürfen.",
+      "rule": "Modalni glagoli u množini imaju isti oblik kao infinitiv."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ihr ___ aufpassen. (sollen)",
+      "answer": "sollt",
+      "accept": ["sollt"],
+      "hint": "sollen ne menja samoglasnik. ihr → -t.",
+      "rule": "sollen je 'pravilan' modalni: ich soll, du sollst, er soll, ihr sollt."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich ___ Schokolade. (mögen)",
+      "options": ["mag", "magst", "mögen"],
+      "answer": "mag",
+      "hint": "mögen → mag (volim/sviđa mi se).",
+      "rule": "mögen: ich mag, du magst, er mag — često znači 'voleti'."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ du das machen? (können)",
+      "answer": "Kannst",
+      "accept": ["kannst", "Kannst"],
+      "hint": "Pitanje: glagol na 1. mestu. du kannst → Kannst du?",
+      "rule": "U pitanju modalni glagol stoji na prvom mestu, infinitiv na kraju."
+    },
+    {
+      "type": "build",
+      "prompt": "Sastavi: 'Moram da učim.'",
+      "words": ["Ich", "muss", "lernen"],
+      "answer": ["Ich", "muss", "lernen"],
+      "hint": "Modalni glagol je na 2. mestu, glavni glagol u infinitivu na kraju.",
+      "rule": "Pravilo: Modalni glagol — ostatak rečenice — infinitiv (na kraju)."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji modalni glagol sa značenjem",
+      "pairs": [
+        { "left": "können", "right": "moći / umeti" },
+        { "left": "müssen", "right": "morati" },
+        { "left": "wollen", "right": "hteti" },
+        { "left": "dürfen", "right": "smeti" }
+      ],
+      "hint": "können — sposobnost, müssen — nužnost.",
+      "rule": "Modalni glagoli izražavaju modalnost: sposobnost, obavezu, dozvolu, želju."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sie ___ heute nicht arbeiten. (müssen)",
+      "options": ["muss", "müssen", "müsst"],
+      "answer": "muss",
+      "hint": "Sie (ona) je 3. lice jednine. müssen → muss.",
+      "rule": "3. lice jednine modalnih glagola NEMA -t."
+    }
+  ]
+}

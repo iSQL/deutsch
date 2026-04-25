@@ -1,0 +1,83 @@
+{
+  "category": "separable-verbs",
+  "title": "Razdvojivi glagoli",
+  "intro": "Razdvojivi glagoli (aufstehen, einkaufen, mitkommen…) — prefiks se odvaja u prezentu i ide na kraj rečenice.",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich ___ um 7 Uhr ___. (aufstehen)",
+      "options": ["aufstehe / —", "stehe / auf", "aufstehe / auf"],
+      "answer": "stehe / auf",
+      "hint": "Prefiks 'auf' se odvaja i ide na kraj rečenice.",
+      "rule": "U prezentu: glagol 2. mesto, prefiks na kraj."
+    },
+    {
+      "type": "fill",
+      "prompt": "Er ___ jeden Morgen früh ___. (aufstehen) — popuni glagol",
+      "answer": "steht",
+      "accept": ["steht"],
+      "hint": "stehen + odvojeni 'auf' na kraju.",
+      "rule": "er steht … auf — 'auf' uvek na kraju."
+    },
+    {
+      "type": "build",
+      "prompt": "'Idem u kupovinu.' (einkaufen)",
+      "words": ["Ich", "kaufe", "ein"],
+      "answer": ["Ich", "kaufe", "ein"],
+      "hint": "ich kaufe (2. mesto) … ein (kraj).",
+      "rule": "ein- se odvaja: ich kaufe ein."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Razdvojivi prefiksi se ___:",
+      "options": ["uvek odvajaju u prezentu", "nikad ne odvajaju", "samo u množini"],
+      "answer": "uvek odvajaju u prezentu",
+      "hint": "Razdvojivi prefiksi su NAGLAŠENI u izgovoru i odvajaju se.",
+      "rule": "Naglašen prefiks → razdvojiv (auf-, ein-, mit-, an-, ab-, aus-, zu-)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Kommst du heute Abend ___? (mitkommen)",
+      "answer": "mit",
+      "accept": ["mit"],
+      "hint": "mitkommen → kommen … mit.",
+      "rule": "Pitanja: glagol (1), prefiks (kraj). Kommst du … mit?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "U Perfektu od 'aufstehen' particip je:",
+      "options": ["aufgestanden", "geaufstanden", "aufstanden"],
+      "answer": "aufgestanden",
+      "hint": "U Partizipu 'ge-' staje IZMEĐU prefiksa i osnove.",
+      "rule": "auf + ge + standen → aufgestanden."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji glagol sa značenjem",
+      "pairs": [
+        { "left": "aufstehen", "right": "ustati" },
+        { "left": "einkaufen", "right": "kupovati" },
+        { "left": "mitkommen", "right": "poći sa nekim" },
+        { "left": "anrufen", "right": "telefonirati" }
+      ],
+      "hint": "Prefiks daje smisao osnovi glagola.",
+      "rule": "Naučite česte prefikse: auf-, ein-, mit-, an-, ab-, aus-."
+    },
+    {
+      "type": "build",
+      "prompt": "'On me zove sutra.' (anrufen)",
+      "words": ["Er", "ruft", "mich", "morgen", "an"],
+      "answer": ["Er", "ruft", "mich", "morgen", "an"],
+      "hint": "anrufen → ruft … an. mich = akuzativ.",
+      "rule": "anrufen + akuzativ. Prefiks na kraj."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir ___ um 18 Uhr ___. (ankommen) — popuni glagol",
+      "answer": "kommen",
+      "accept": ["kommen"],
+      "hint": "wir kommen … an.",
+      "rule": "ankommen → kommen … an (stići)."
+    }
+  ]
+}

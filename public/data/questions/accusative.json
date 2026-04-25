@@ -1,0 +1,99 @@
+{
+  "category": "accusative",
+  "title": "Akuzativ",
+  "intro": "Akuzativ je padež direktnog objekta. Pitanje: Wen? Was? Samo se muški rod menja: der → den, ein → einen.",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich sehe ___ Mann (m).",
+      "options": ["der", "den", "dem"],
+      "answer": "den",
+      "hint": "Akuzativ muški: der → den.",
+      "rule": "U akuzativu samo muški rod menja oblik: der → den, ein → einen."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sie kauft ___ Tasche (f).",
+      "options": ["die", "der", "den"],
+      "answer": "die",
+      "hint": "Ženski rod ostaje die u akuzativu.",
+      "rule": "Akuzativ: f → die (nepromenjeno), n → das (nepromenjeno), pl → die."
+    },
+    {
+      "type": "fill",
+      "prompt": "Er liest ___ Buch (n).",
+      "answer": "das",
+      "accept": ["das", "Das"],
+      "hint": "Srednji rod ne menja oblik u akuzativu.",
+      "rule": "das Buch (nom) = das Buch (akk)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir haben ___ Hund (m).",
+      "answer": "einen",
+      "accept": ["einen"],
+      "hint": "Neodređeni član u akuzativu, muški rod: ein → einen.",
+      "rule": "Pravilo: u akuzativu samo muški rod dodaje -en."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich besuche ___ Freund (m).",
+      "options": ["mein", "meinen", "meinem"],
+      "answer": "meinen",
+      "hint": "Prisvojne zamenice se menjaju kao ein. Mein → meinen u akuzativu (m).",
+      "rule": "mein, dein, sein, ihr, unser, euer, ihr — svi prate obrazac kao ein."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji rečenicu sa pravim članom u akuzativu",
+      "pairs": [
+        { "left": "Ich esse ___ Apfel (m)", "right": "den" },
+        { "left": "Ich trinke ___ Milch (f)", "right": "die" },
+        { "left": "Ich lese ___ Buch (n)", "right": "das" },
+        { "left": "Ich sehe ___ Kinder (pl)", "right": "die" }
+      ],
+      "hint": "Samo muški rod menja član: den.",
+      "rule": "Akuzativ: den / die / das / die."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Hast du ___ Bruder (m)?",
+      "options": ["ein", "einen", "einem"],
+      "answer": "einen",
+      "hint": "haben uvek traži akuzativ. Bruder je muški → einen.",
+      "rule": "Glagol haben uvek povlači akuzativ za objekat."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich kaufe ___ Auto (n).",
+      "answer": "ein",
+      "accept": ["ein", "Ein"],
+      "hint": "Auto je srednji rod — ein ostaje ein i u akuzativu.",
+      "rule": "Srednji rod: ein (nom) = ein (akk)."
+    },
+    {
+      "type": "build",
+      "prompt": "Sastavi rečenicu: 'Vidim psa.'",
+      "words": ["Ich", "sehe", "den", "Hund"],
+      "answer": ["Ich", "sehe", "den", "Hund"],
+      "hint": "Glagol je na drugom mestu, objekat u akuzativu.",
+      "rule": "Red reči: Subjekat — Glagol — Objekat (SVO)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Es gibt ___ Problem (n).",
+      "options": ["ein", "einen", "einem"],
+      "answer": "ein",
+      "hint": "es gibt uvek traži akuzativ; Problem je srednji rod.",
+      "rule": "es gibt + akuzativ — uvek!"
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich habe ___ Schwester (f).",
+      "answer": "eine",
+      "accept": ["eine"],
+      "hint": "Ženski rod akuzativa: eine (nepromenjeno).",
+      "rule": "eine Schwester (nom) = eine Schwester (akk)."
+    }
+  ]
+}

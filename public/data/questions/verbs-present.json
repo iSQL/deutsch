@@ -1,0 +1,99 @@
+{
+  "category": "verbs-present",
+  "title": "Konjugacija glagola — Prezent",
+  "intro": "Pravilni glagoli u prezentu menjaju nastavke: ich -e, du -st, er/sie/es -t, wir -en, ihr -t, sie/Sie -en.",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich ___ Deutsch. (lernen)",
+      "options": ["lerne", "lernst", "lernt"],
+      "answer": "lerne",
+      "hint": "ich + nastavak -e.",
+      "rule": "ich → osnova + -e."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Du ___ schnell. (laufen)",
+      "options": ["läufst", "laufst", "läufts"],
+      "answer": "läufst",
+      "hint": "laufen je nepravilan: au → äu u 2. i 3. licu jednine.",
+      "rule": "Jaki glagoli sa au menjaju u äu: laufen → du läufst, er läuft."
+    },
+    {
+      "type": "fill",
+      "prompt": "Er ___ jeden Tag. (arbeiten)",
+      "answer": "arbeitet",
+      "accept": ["arbeitet"],
+      "hint": "Glagol završava na -t pa dodajemo -et: arbeit + et.",
+      "rule": "Glagoli na -t/-d/-tn dobijaju -et u 2./3. licu radi izgovora."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wir ___ ins Kino. (gehen)",
+      "options": ["gehe", "gehst", "gehen"],
+      "answer": "gehen",
+      "hint": "wir → nastavak -en.",
+      "rule": "wir = osnova + -en (= infinitiv)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ihr ___ Pizza. (essen)",
+      "answer": "esst",
+      "accept": ["esst", "eßt"],
+      "hint": "ihr → -t. Osnova ess + t = esst.",
+      "rule": "ihr → osnova + -t."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sie (oni) ___ Musik. (hören)",
+      "options": ["hört", "hörst", "hören"],
+      "answer": "hören",
+      "hint": "sie (oni) → -en.",
+      "rule": "sie/Sie = osnova + -en."
+    },
+    {
+      "type": "fill",
+      "prompt": "Du ___ Englisch. (sprechen)",
+      "answer": "sprichst",
+      "accept": ["sprichst"],
+      "hint": "sprechen je nepravilan: e → i u 2./3. licu.",
+      "rule": "Jaki glagoli e → i: sprechen, geben, helfen, nehmen."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Er ___ einen Apfel. (essen)",
+      "options": ["esst", "isst", "esset"],
+      "answer": "isst",
+      "hint": "essen → e → i, treće lice: er isst.",
+      "rule": "essen je nepravilan: ich esse, du isst, er isst."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich ___ ein Buch. (lesen)",
+      "answer": "lese",
+      "accept": ["lese"],
+      "hint": "Prvo lice je redovno: lese.",
+      "rule": "Promena samo u 2./3. licu jednine: du liest, er liest."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji zamenicu sa nastavkom",
+      "pairs": [
+        { "left": "ich", "right": "-e" },
+        { "left": "du", "right": "-st" },
+        { "left": "er/sie/es", "right": "-t" },
+        { "left": "wir / sie / Sie", "right": "-en" }
+      ],
+      "hint": "ihr ima -t kao i 3. lice jednine.",
+      "rule": "Pravilni nastavci prezenta: -e, -st, -t, -en, -t, -en."
+    },
+    {
+      "type": "fill",
+      "prompt": "Sie (Vi formalno) ___ Deutsch. (verstehen)",
+      "answer": "verstehen",
+      "accept": ["verstehen"],
+      "hint": "Sie (formalno) ide kao množina sie → -en.",
+      "rule": "Vi (formalno) = sie (oni) po obliku — uvek -en."
+    }
+  ]
+}

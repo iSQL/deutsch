@@ -1,0 +1,91 @@
+{
+  "category": "possessive",
+  "title": "Prisvojne zamenice",
+  "intro": "mein, dein, sein, ihr, unser, euer, ihr/Ihr — menjaju se kao 'ein' (mešovita deklinacija).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Das ist ___ Bruder. (moj)",
+      "options": ["mein", "meine", "meinen"],
+      "answer": "mein",
+      "hint": "Bruder je muški rod, nominativ → mein (kao 'ein').",
+      "rule": "mein/dein/sein… nemaju nastavak u nom muški i nom/akk srednji."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das ist ___ Mutter. (moja)",
+      "answer": "meine",
+      "accept": ["meine"],
+      "hint": "Mutter je ženski → meine.",
+      "rule": "Ženski nominativ: meine, deine, seine…"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich besuche ___ Vater. (svog)",
+      "options": ["mein", "meine", "meinen"],
+      "answer": "meinen",
+      "hint": "Vater je muški, akuzativ → meinen.",
+      "rule": "Akuzativ muški: -en (kao einen)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wo ist ___ Auto? (tvoj)",
+      "answer": "dein",
+      "accept": ["dein"],
+      "hint": "Auto je srednjeg roda, nominativ → dein.",
+      "rule": "Srednji nominativ: bez nastavka (dein, mein…)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Er liebt ___ Frau. (svoju)",
+      "options": ["sein", "seine", "seiner"],
+      "answer": "seine",
+      "hint": "Frau ženski, akuzativ → seine (nepromenjeno kao nominativ).",
+      "rule": "Ženski rod: nominativ = akuzativ (seine, meine…)."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ Hund ist süß. (njihov)",
+      "answer": "Ihr",
+      "accept": ["ihr", "Ihr"],
+      "hint": "ihr (njihov, sa malim slovom) — Hund muški nom → bez nastavka.",
+      "rule": "ihr = njen (sie ž.) ili njihov (sie pl). Razlika samo u kontekstu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wir lieben ___ Kinder. (našu decu)",
+      "options": ["unser", "unsere", "unseren"],
+      "answer": "unsere",
+      "hint": "Plural akuzativ → -e (unsere).",
+      "rule": "Plural sa članom: unsere, meine, deine — uvek -e."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji zamenicu sa značenjem",
+      "pairs": [
+        { "left": "mein", "right": "moj" },
+        { "left": "dein", "right": "tvoj" },
+        { "left": "sein", "right": "njegov / njegovo" },
+        { "left": "ihr", "right": "njen / njihov" }
+      ],
+      "hint": "ihr ima dvojako značenje — kontekst odlučuje.",
+      "rule": "sein (m/n) — od er/es; ihr — od sie."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich spiele mit ___ Bruder. (sa svojim, m, dativ)",
+      "answer": "meinem",
+      "accept": ["meinem"],
+      "hint": "mit + dativ; muški dativ → -em.",
+      "rule": "Dativ: meinem (m/n), meiner (f), meinen (pl + n na imenici)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Hast du ___ Schlüssel? (svoj, m, akk)",
+      "options": ["dein", "deine", "deinen"],
+      "answer": "deinen",
+      "hint": "Schlüssel m, akuzativ → deinen.",
+      "rule": "haben + akuzativ; m akk dobija -en."
+    }
+  ]
+}

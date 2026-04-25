@@ -1,0 +1,99 @@
+{
+  "category": "prepositions",
+  "title": "Predlozi i padež",
+  "intro": "Neki predlozi traže akuzativ, neki dativ, a 'Wechselpräpositionen' menjaju padež po smislu (kretanje = akk, mirovanje = dat).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich gehe in ___ Schule (f).",
+      "options": ["die", "der", "den"],
+      "answer": "die",
+      "hint": "Kretanje (Wohin?) → akuzativ. Schule (f) akk → die.",
+      "rule": "Wechselpräpositionen + akk za kretanje (Wohin?)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich bin in ___ Schule (f).",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "Mirovanje (Wo?) → dativ. Schule (f) dat → der.",
+      "rule": "Wechselpräpositionen + dat za lokaciju (Wo?)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich fahre mit ___ Bus (m).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "mit uvek + dativ; Bus (m) dat → dem.",
+      "rule": "mit, nach, aus, bei, von, zu, seit, gegenüber → uvek dativ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Geschenk ist für ___ Mutter (f).",
+      "answer": "die",
+      "accept": ["die"],
+      "hint": "für + akuzativ; Mutter (f) akk → die.",
+      "rule": "für, gegen, ohne, um, durch → uvek akuzativ."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das Buch liegt auf ___ Tisch (m).",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "Wo? → dativ. Tisch (m) → dem.",
+      "rule": "auf + dativ kada nešto već 'leži' negde."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich lege das Buch auf ___ Tisch (m).",
+      "options": ["der", "den", "dem"],
+      "answer": "den",
+      "hint": "Wohin? → akuzativ. Tisch (m) akk → den.",
+      "rule": "legen/stellen/setzen + akuzativ (Wohin?)."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji predlog sa padežom",
+      "pairs": [
+        { "left": "für", "right": "akuzativ" },
+        { "left": "mit", "right": "dativ" },
+        { "left": "wegen", "right": "genitiv" },
+        { "left": "in (kretanje)", "right": "akuzativ" }
+      ],
+      "hint": "Wechselpräpositionen mogu i akk i dat — zavisi od pitanja Wo?/Wohin?",
+      "rule": "Naučite predloge u grupama po padežu."
+    },
+    {
+      "type": "fill",
+      "prompt": "Die Katze sitzt unter ___ Bett (n).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "Wo? → dativ. Bett (n) dat → dem.",
+      "rule": "unter + dat (lokacija)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir laufen durch ___ Park (m).",
+      "answer": "den",
+      "accept": ["den"],
+      "hint": "durch + akuzativ; Park (m) akk → den.",
+      "rule": "durch + akuzativ — uvek (kroz)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich wohne seit ___ Jahr (n) hier.",
+      "options": ["ein", "einem", "einen"],
+      "answer": "einem",
+      "hint": "seit + dativ; Jahr (n) dat → einem.",
+      "rule": "seit + dat (od kada)."
+    },
+    {
+      "type": "build",
+      "prompt": "'Idem u kuhinju.' (kretanje)",
+      "words": ["Ich", "gehe", "in", "die", "Küche"],
+      "answer": ["Ich", "gehe", "in", "die", "Küche"],
+      "hint": "Wohin? → in + akk. Küche (f) akk → die.",
+      "rule": "Kretanje 'u' = in + akuzativ."
+    }
+  ]
+}

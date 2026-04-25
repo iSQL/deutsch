@@ -1,0 +1,107 @@
+{
+  "category": "dative",
+  "title": "Dativ",
+  "intro": "Dativ je padež indirektnog objekta. Pitanje: Wem? Tabela: dem (m), der (f), dem (n), den + -n (pl).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich helfe ___ Mann (m).",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "helfen uvek traži dativ. Muški rod u dativu: dem.",
+      "rule": "Glagoli koji uvek traže dativ: helfen, danken, gefallen, gehören, antworten."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sie gibt ___ Frau (f) ein Buch.",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "Ženski rod u dativu: die → der.",
+      "rule": "Dativ ženskog roda: die → der (kao u 'der Frau')."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich spreche mit ___ Kind (n).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "mit uvek traži dativ. Srednji rod: das → dem.",
+      "rule": "Predlozi koji uvek traže dativ: mit, nach, aus, bei, von, zu, seit."
+    },
+    {
+      "type": "fill",
+      "prompt": "Er gibt ___ Kindern (pl) Bonbons.",
+      "answer": "den",
+      "accept": ["den"],
+      "hint": "Plural u dativu: die → den, i imenica dobija -n na kraju.",
+      "rule": "Pravilo plurala u dativu: die + N → den + N+n (Kinder → Kindern)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das gehört ___ Lehrer (m).",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "gehören traži dativ.",
+      "rule": "gehören (pripadati) → dativ. 'Komu pripada?' → Wem?"
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji član u dativu sa rodom",
+      "pairs": [
+        { "left": "muški (m)", "right": "dem" },
+        { "left": "ženski (f)", "right": "der" },
+        { "left": "srednji (n)", "right": "dem" },
+        { "left": "množina (pl)", "right": "den" }
+      ],
+      "hint": "Pažnja: u dativu ženski rod ima 'der' — kao muški u nominativu!",
+      "rule": "Dativ: dem / der / dem / den."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich danke ___ Freundin (f) für das Geschenk.",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "danken → dativ. Ženski rod → der.",
+      "rule": "danken + dativ: 'zahvaliti nekome'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wir wohnen bei ___ Eltern (pl).",
+      "options": ["die", "den", "der"],
+      "answer": "den",
+      "hint": "bei uvek traži dativ. Plural: den + Eltern.",
+      "rule": "bei + dativ — uvek (kod nekoga)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Buch gefällt ___ Mädchen (n).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "gefallen traži dativ. Srednji rod → dem.",
+      "rule": "gefallen + dativ: 'sviđati se nekome'."
+    },
+    {
+      "type": "build",
+      "prompt": "Sastavi: 'Pomažem majci.'",
+      "words": ["Ich", "helfe", "der", "Mutter"],
+      "answer": ["Ich", "helfe", "der", "Mutter"],
+      "hint": "helfen + dativ; Mutter je ženski rod → der.",
+      "rule": "Subjekat — glagol — objekat u dativu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich fahre mit ___ Auto (n).",
+      "options": ["das", "dem", "den"],
+      "answer": "dem",
+      "hint": "mit + dativ; srednji rod → dem.",
+      "rule": "mit + dativ za sredstvo: mit dem Auto, mit dem Bus."
+    },
+    {
+      "type": "fill",
+      "prompt": "Sie antwortet ___ Lehrer (m).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "antworten traži dativ.",
+      "rule": "antworten + dativ: 'odgovoriti nekome'."
+    }
+  ]
+}

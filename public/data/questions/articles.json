@@ -1,0 +1,107 @@
+{
+  "category": "articles",
+  "title": "Članovi (der/die/das)",
+  "intro": "Svaka nemačka imenica ima rod: der (muški), die (ženski), das (srednji).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Koji je određeni član za reč ___ Mann (čovek)?",
+      "options": ["der", "die", "das"],
+      "answer": "der",
+      "hint": "Mann je muškog roda — koristi se der.",
+      "rule": "Imenice koje označavaju muškarce su muškog roda: der Mann, der Vater, der Bruder."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Koji je određeni član za ___ Frau (žena)?",
+      "options": ["der", "die", "das"],
+      "answer": "die",
+      "hint": "Frau je ženskog roda — die.",
+      "rule": "Imenice za žene su ženskog roda: die Frau, die Mutter, die Schwester."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Koji je određeni član za ___ Kind (dete)?",
+      "options": ["der", "die", "das"],
+      "answer": "das",
+      "hint": "Kind je srednjeg roda — das.",
+      "rule": "Mnoge umanjenice i opšti pojmovi su srednjeg roda: das Kind, das Mädchen."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ Sonne scheint hell.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Die",
+      "hint": "Imenice koje završavaju na -e često su ženskog roda.",
+      "rule": "Pravilo: imenice na -e (Sonne, Blume, Lampe) su uglavnom ženskog roda."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ Auto ist neu.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Das",
+      "hint": "Auto je srednjeg roda.",
+      "rule": "Mnoge pozajmljenice i tehnički pojmovi su srednjeg roda: das Auto, das Hotel."
+    },
+    {
+      "type": "fill",
+      "prompt": "Upiši određeni član: ___ Tisch (sto).",
+      "answer": "der",
+      "accept": ["der", "Der"],
+      "hint": "Imenice na -isch i većina predmeta u kuhinji/kući su muškog roda.",
+      "rule": "der Tisch, der Stuhl, der Schrank — nameštaj je često muškog roda."
+    },
+    {
+      "type": "fill",
+      "prompt": "Upiši određeni član: ___ Universität.",
+      "answer": "die",
+      "accept": ["die", "Die"],
+      "hint": "Sve imenice na -tät su ženskog roda.",
+      "rule": "Sufiksi -ung, -heit, -keit, -schaft, -tät, -ion su ženski."
+    },
+    {
+      "type": "fill",
+      "prompt": "Upiši neodređeni član: Ich habe ___ Bruder.",
+      "answer": "einen",
+      "accept": ["einen"],
+      "hint": "Bruder je muški (der), a koristi se u akuzativu — einen.",
+      "rule": "Akuzativ: ein → einen za muški rod. Ženski i srednji ostaju ein/eine."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji imenicu sa članom",
+      "pairs": [
+        { "left": "Mädchen", "right": "das" },
+        { "left": "Buch", "right": "das" },
+        { "left": "Tasche", "right": "die" },
+        { "left": "Apfel", "right": "der" }
+      ],
+      "hint": "Mädchen je izuzetak — iako znači devojčica, srednjeg je roda zbog -chen.",
+      "rule": "Sve imenice na -chen i -lein su srednjeg roda, bez obzira na značenje."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ Zeitung liegt auf dem Tisch.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Die",
+      "hint": "Sufiks -ung uvek je ženski.",
+      "rule": "die Zeitung, die Wohnung, die Bedeutung — sve na -ung su ženskog roda."
+    },
+    {
+      "type": "fill",
+      "prompt": "Upiši član: ___ Mädchen ist klein.",
+      "answer": "Das",
+      "accept": ["das", "Das"],
+      "hint": "Iako se misli na devojčicu, oblik na -chen je uvek srednji.",
+      "rule": "Pravilo deminutiva: -chen i -lein → uvek das."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ Fenster ist offen.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Das",
+      "hint": "Fenster je srednjeg roda.",
+      "rule": "das Fenster, das Zimmer — mnoge stvari u kući su srednjeg roda."
+    }
+  ]
+}

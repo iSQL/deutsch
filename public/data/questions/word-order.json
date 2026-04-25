@@ -1,0 +1,91 @@
+{
+  "category": "word-order",
+  "title": "Red reči",
+  "intro": "Glagol je uvek na 2. mestu u izjavnoj rečenici. U pitanjima glagol ide na 1. mesto. Modalni glagol → infinitiv ide na kraj.",
+  "questions": [
+    {
+      "type": "build",
+      "prompt": "'Ja danas idem u školu.'",
+      "words": ["Ich", "gehe", "heute", "in", "die", "Schule"],
+      "answer": ["Ich", "gehe", "heute", "in", "die", "Schule"],
+      "hint": "Glagol uvek na 2. mestu.",
+      "rule": "TMP red: Time — Manner — Place. Vreme pre mesta."
+    },
+    {
+      "type": "build",
+      "prompt": "'Danas idem u školu.' (počni sa Heute)",
+      "words": ["Heute", "gehe", "ich", "in", "die", "Schule"],
+      "answer": ["Heute", "gehe", "ich", "in", "die", "Schule"],
+      "hint": "Ako počneš drugim elementom, glagol ostaje na 2. mestu, subjekat ide iza.",
+      "rule": "Inverzija: Heute (1) gehe (2) ich (3)…"
+    },
+    {
+      "type": "build",
+      "prompt": "Pitanje: 'Da li učiš nemački?'",
+      "words": ["Lernst", "du", "Deutsch"],
+      "answer": ["Lernst", "du", "Deutsch"],
+      "hint": "Da/Ne pitanje — glagol na prvom mestu.",
+      "rule": "Da-Ne pitanja počinju glagolom: Lernst du? Hast du? Bist du?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Koja rečenica je ispravna?",
+      "options": [
+        "Ich heute lerne Deutsch.",
+        "Heute ich lerne Deutsch.",
+        "Heute lerne ich Deutsch."
+      ],
+      "answer": "Heute lerne ich Deutsch.",
+      "hint": "Glagol mora biti na 2. mestu.",
+      "rule": "V2 pravilo: konjugovan glagol uvek na 2. poziciji."
+    },
+    {
+      "type": "build",
+      "prompt": "'Moram da idem kući.' (sa modalnim glagolom)",
+      "words": ["Ich", "muss", "nach", "Hause", "gehen"],
+      "answer": ["Ich", "muss", "nach", "Hause", "gehen"],
+      "hint": "Modalni glagol je 2., infinitiv glavni je na kraju.",
+      "rule": "Modalni + infinitiv → 'rečenična zagrada': muss … gehen."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Koja je ispravna?",
+      "options": [
+        "Ich kann nicht heute kommen.",
+        "Ich kann heute nicht kommen.",
+        "Heute kann ich nicht kommen."
+      ],
+      "answer": "Ich kann heute nicht kommen.",
+      "hint": "Više od jedne opcije može biti tačno gramatički — najprirodnije: 'nicht' pre infinitiva.",
+      "rule": "'nicht' obično ide na kraj ili pre dela koji negira (infinitiv)."
+    },
+    {
+      "type": "build",
+      "prompt": "'Sutra ću kupiti hleb.' (sa werden — buduće)",
+      "words": ["Morgen", "werde", "ich", "Brot", "kaufen"],
+      "answer": ["Morgen", "werde", "ich", "Brot", "kaufen"],
+      "hint": "Pomoćni glagol na 2. mestu, infinitiv glavnog na kraju.",
+      "rule": "Futur: werden + infinitiv (rečenična zagrada)."
+    },
+    {
+      "type": "build",
+      "prompt": "W-pitanje: 'Gde stanuješ?'",
+      "words": ["Wo", "wohnst", "du"],
+      "answer": ["Wo", "wohnst", "du"],
+      "hint": "Wo (1) — wohnst (2) — du (3).",
+      "rule": "W-pitanja: upitna reč (1), glagol (2), subjekat (3)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Koje je ispravno: 'Ich gehe heute Abend ins Kino.'",
+      "options": [
+        "Tačno.",
+        "Pogrešno — ins Kino mora biti pre heute Abend.",
+        "Pogrešno — glagol nije na 2. mestu."
+      ],
+      "answer": "Tačno.",
+      "hint": "Vreme (heute Abend) ide pre mesta (ins Kino).",
+      "rule": "TeKaMoLo: Temporal, Kausal, Modal, Lokal."
+    }
+  ]
+}

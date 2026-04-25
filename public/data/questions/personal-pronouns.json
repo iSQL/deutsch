@@ -1,0 +1,91 @@
+{
+  "category": "personal-pronouns",
+  "title": "Lične zamenice",
+  "intro": "Lične zamenice menjaju oblik po padežu: ich/mich/mir, du/dich/dir, er/ihn/ihm…",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "___ bin Student.",
+      "options": ["Ich", "Du", "Er"],
+      "answer": "Ich",
+      "hint": "1. lice jednine: ich (= ja).",
+      "rule": "ich = ja, du = ti, er = on, sie = ona, es = ono."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wie heißt ___? (ti)",
+      "answer": "du",
+      "accept": ["du"],
+      "hint": "Neformalno 'ti' = du.",
+      "rule": "du (neformalno) vs. Sie (formalno)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich sehe ___. (njega)",
+      "options": ["er", "ihn", "ihm"],
+      "answer": "ihn",
+      "hint": "Akuzativ 'on' → ihn.",
+      "rule": "Akuzativ ličnih zamenica: mich, dich, ihn, sie, es, uns, euch, sie."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Er hilft ___. (meni)",
+      "options": ["ich", "mich", "mir"],
+      "answer": "mir",
+      "hint": "helfen + dativ. 'Meni' u dativu = mir.",
+      "rule": "Dativ ličnih zamenica: mir, dir, ihm, ihr, ihm, uns, euch, ihnen."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich gebe ___ ein Buch. (tebi)",
+      "answer": "dir",
+      "accept": ["dir"],
+      "hint": "Dativ 'ti' = dir.",
+      "rule": "dir = tebi (dativ od du)."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji nominativ — akuzativ — dativ",
+      "pairs": [
+        { "left": "ich", "right": "mich / mir" },
+        { "left": "du", "right": "dich / dir" },
+        { "left": "er", "right": "ihn / ihm" },
+        { "left": "sie (ona)", "right": "sie / ihr" }
+      ],
+      "hint": "Tabela ličnih zamenica po padežima.",
+      "rule": "Naučite paralelno: nominativ / akuzativ / dativ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir besuchen ___. (vas, neformalno)",
+      "answer": "euch",
+      "accept": ["euch"],
+      "hint": "ihr → akuzativ/dativ = euch.",
+      "rule": "ihr (vi neformalno) → euch u akuzativu i dativu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ kommen aus Berlin. (oni)",
+      "options": ["Sie", "Er", "Es"],
+      "answer": "Sie",
+      "hint": "'oni' = sie (sa malim s u sredini rečenice).",
+      "rule": "sie = ona / oni / Vi (formalno) — kontekst odlučuje."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich danke ___. (njoj)",
+      "answer": "ihr",
+      "accept": ["ihr", "Ihr"],
+      "hint": "danken + dativ; 'njoj' = ihr.",
+      "rule": "ihr = njoj (dativ od sie ženski rod)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Können Sie ___ helfen? (meni)",
+      "options": ["ich", "mich", "mir"],
+      "answer": "mir",
+      "hint": "helfen + dativ. 'Meni' = mir.",
+      "rule": "mir uvek u dativu (1. lice jednine)."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "category": "plurals",
+  "title": "Množina imenica",
+  "intro": "Nemački plural je nepravilan. Pet glavnih obrazaca: -e, -en/-n, -er, -s, bez nastavka (često sa umlautom).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Plural od 'der Tisch'?",
+      "options": ["die Tische", "die Tischen", "die Tischer"],
+      "answer": "die Tische",
+      "hint": "Mnoge muške imenice dobijaju -e u pluralu.",
+      "rule": "Tip 1: -e (često muški rod): Tisch → Tische, Hund → Hunde."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Plural od 'die Frau'?",
+      "options": ["die Frauen", "die Frauer", "die Fraus"],
+      "answer": "die Frauen",
+      "hint": "Većina ženskih imenica dobija -en/-n.",
+      "rule": "Tip 2: -en/-n (skoro sve ženske): Frau → Frauen, Blume → Blumen."
+    },
+    {
+      "type": "fill",
+      "prompt": "Plural od 'das Kind' = die ___",
+      "answer": "Kinder",
+      "accept": ["Kinder", "kinder"],
+      "hint": "Mnoge srednje imenice dobijaju -er, ponekad sa umlautom.",
+      "rule": "Tip 3: -er (često srednji): Kind → Kinder, Buch → Bücher."
+    },
+    {
+      "type": "fill",
+      "prompt": "Plural od 'das Auto' = die ___",
+      "answer": "Autos",
+      "accept": ["Autos", "autos"],
+      "hint": "Pozajmljenice često dobijaju -s.",
+      "rule": "Tip 4: -s (pozajmljenice): Auto → Autos, Hotel → Hotels."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Plural od 'der Apfel'?",
+      "options": ["die Apfels", "die Äpfel", "die Apfeln"],
+      "answer": "die Äpfel",
+      "hint": "Bez nastavka, ali se a → ä (umlaut).",
+      "rule": "Tip 5: bez nastavka, samo umlaut: Apfel → Äpfel, Vater → Väter."
+    },
+    {
+      "type": "fill",
+      "prompt": "Plural od 'das Buch' = die ___",
+      "answer": "Bücher",
+      "accept": ["Bücher", "buecher", "Buecher"],
+      "hint": "-er + umlaut.",
+      "rule": "Buch → Bücher (uvek je u → ü)."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji imenicu sa pluralom",
+      "pairs": [
+        { "left": "der Mann", "right": "die Männer" },
+        { "left": "die Blume", "right": "die Blumen" },
+        { "left": "das Foto", "right": "die Fotos" },
+        { "left": "der Lehrer", "right": "die Lehrer" }
+      ],
+      "hint": "Različiti obrasci za različite imenice.",
+      "rule": "Imenice na -er, -en, -el često ostaju iste u pluralu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Plural u dativu: 'Ich spreche mit den ___' (Kinder)",
+      "options": ["Kinder", "Kindern", "Kinderen"],
+      "answer": "Kindern",
+      "hint": "Dativ plural — imenica dobija -n na kraju (ako već nema).",
+      "rule": "U dativu pluralu uvek -n: Kindern, Männern, Frauen (već ima -n)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Plural od 'die Lampe' = die ___",
+      "answer": "Lampen",
+      "accept": ["Lampen", "lampen"],
+      "hint": "Imenica na -e dobija -n.",
+      "rule": "Imenice na -e: dodaje se samo -n (Lampe → Lampen)."
+    }
+  ]
+}

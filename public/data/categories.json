@@ -1,0 +1,32 @@
+{
+  "levels": [
+    {
+      "id": "A1",
+      "title": "A1 — Početni nivo",
+      "categories": [
+        { "id": "articles", "title": "Članovi (der/die/das)", "subtitle": "Određeni i neodređeni član", "file": "articles.json" },
+        { "id": "nominative", "title": "Nominativ", "subtitle": "Subjekat rečenice", "file": "nominative.json" },
+        { "id": "accusative", "title": "Akuzativ", "subtitle": "Direktni objekat", "file": "accusative.json" },
+        { "id": "dative", "title": "Dativ", "subtitle": "Indirektni objekat", "file": "dative.json" },
+        { "id": "verbs-present", "title": "Konjugacija glagola", "subtitle": "Prezent", "file": "verbs-present.json" },
+        { "id": "modal-verbs", "title": "Modalni glagoli", "subtitle": "können, müssen, wollen…", "file": "modal-verbs.json" },
+        { "id": "personal-pronouns", "title": "Lične zamenice", "subtitle": "ich, du, er…", "file": "personal-pronouns.json" },
+        { "id": "possessive", "title": "Prisvojne zamenice", "subtitle": "mein, dein, sein…", "file": "possessive.json" },
+        { "id": "plurals", "title": "Množina imenica", "subtitle": "Oblici plurala", "file": "plurals.json" },
+        { "id": "word-order", "title": "Red reči", "subtitle": "Pozicija glagola", "file": "word-order.json" }
+      ]
+    },
+    {
+      "id": "A2",
+      "title": "A2 — Osnovni nivo",
+      "categories": [
+        { "id": "genitive", "title": "Genitiv", "subtitle": "Pripadnost", "file": "genitive.json" },
+        { "id": "adjective-declension", "title": "Deklinacija prideva", "subtitle": "Slaba, jaka i mešovita", "file": "adjective-declension.json" },
+        { "id": "perfekt", "title": "Perfekat", "subtitle": "Prošlo vreme sa haben/sein", "file": "perfekt.json" },
+        { "id": "prepositions", "title": "Predlozi i padež", "subtitle": "Wechselpräpositionen i ostali", "file": "prepositions.json" },
+        { "id": "separable-verbs", "title": "Razdvojivi glagoli", "subtitle": "aufstehen, mitkommen…", "file": "separable-verbs.json" },
+        { "id": "comparison", "title": "Poređenje prideva", "subtitle": "Komparativ i superlativ", "file": "comparison.json" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "category": "comparison",
+  "title": "Poređenje prideva",
+  "intro": "Komparativ: pridev + -er. Superlativ: am + pridev + -sten ili der/die/das + pridev + -ste.",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Komparativ od 'klein'?",
+      "options": ["kleiner", "kleinst", "kleinen"],
+      "answer": "kleiner",
+      "hint": "Pravilo: pridev + -er.",
+      "rule": "klein → kleiner → am kleinsten."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Superlativ od 'alt'?",
+      "options": ["am altsten", "am ältesten", "am alter"],
+      "answer": "am ältesten",
+      "hint": "Kratki pridevi sa a/o/u često dobijaju umlaut + -esten.",
+      "rule": "alt → älter → am ältesten."
+    },
+    {
+      "type": "fill",
+      "prompt": "Komparativ od 'gut' = ___",
+      "answer": "besser",
+      "accept": ["besser"],
+      "hint": "Nepravilan oblik — naučiti napamet.",
+      "rule": "gut → besser → am besten."
+    },
+    {
+      "type": "fill",
+      "prompt": "Superlativ od 'gut' = am ___",
+      "answer": "besten",
+      "accept": ["besten"],
+      "hint": "gut je nepravilan: gut → besser → am besten.",
+      "rule": "gut, viel, gern, hoch — svi nepravilni."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Mein Bruder ist ___ als ich. (groß)",
+      "options": ["großer", "größer", "großest"],
+      "answer": "größer",
+      "hint": "groß → größer (umlaut + -er).",
+      "rule": "groß → größer → am größten."
+    },
+    {
+      "type": "fill",
+      "prompt": "Berlin ist ___ als München. (klein) — koristi komparativ",
+      "answer": "kleiner",
+      "accept": ["kleiner"],
+      "hint": "Komparativ: klein + er.",
+      "rule": "Komparativ + 'als' za poređenje."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji pozitiv → komparativ → superlativ",
+      "pairs": [
+        { "left": "alt", "right": "älter / am ältesten" },
+        { "left": "jung", "right": "jünger / am jüngsten" },
+        { "left": "gut", "right": "besser / am besten" },
+        { "left": "viel", "right": "mehr / am meisten" }
+      ],
+      "hint": "Mnogi kratki pridevi sa a/o/u dobijaju umlaut.",
+      "rule": "alt/jung/groß/oft/lang — sa umlautom u kompariranju."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das ist ___ Buch in der Bibliothek. (interessant — superlativ)",
+      "options": ["am interessantesten", "das interessanteste", "interessanter"],
+      "answer": "das interessanteste",
+      "hint": "U atributivnoj poziciji (pred imenicom): der/die/das + pridev + -ste(n).",
+      "rule": "Atributivni superlativ: das interessanteste Buch."
+    },
+    {
+      "type": "fill",
+      "prompt": "Heute ist es ___ als gestern. (warm) — komparativ",
+      "answer": "wärmer",
+      "accept": ["wärmer", "waermer"],
+      "hint": "warm → wärmer (umlaut).",
+      "rule": "warm → wärmer → am wärmsten."
+    }
+  ]
+}

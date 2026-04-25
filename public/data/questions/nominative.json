@@ -1,0 +1,95 @@
+{
+  "category": "nominative",
+  "title": "Nominativ",
+  "intro": "Nominativ je padež subjekta — ko ili šta vrši radnju. Pitanja: Wer? Was?",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "___ Hund (m) bellt laut.",
+      "options": ["Der", "Den", "Dem"],
+      "answer": "Der",
+      "hint": "Subjekat rečenice je u nominativu. Muški rod → der.",
+      "rule": "Nominativ: der (m), die (f), das (n), die (pl)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ Lehrerin (f) ist sehr nett.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Die",
+      "hint": "Lehrerin je ženski rod — Wer? Die Lehrerin.",
+      "rule": "Ženski rod u nominativu uvek je die."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ Buch (n) liegt auf dem Tisch.",
+      "answer": "Das",
+      "accept": ["das", "Das"],
+      "hint": "Buch je srednjeg roda, a u rečenici je subjekat (nominativ).",
+      "rule": "Srednji rod u nominativu: das."
+    },
+    {
+      "type": "mcq",
+      "prompt": "___ Kinder (pl) spielen im Garten.",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Die",
+      "hint": "Množina u nominativu uvek koristi die.",
+      "rule": "Plural u svim rodovima: nominativ → die."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ Mann ist mein Vater.",
+      "answer": "Der",
+      "accept": ["der", "Der"],
+      "hint": "Mann je muški rod, subjekat → nominativ.",
+      "rule": "Subjekat odgovara na pitanje Wer? ili Was?"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Koja je rečenica ispravna?",
+      "options": [
+        "Den Hund schläft.",
+        "Der Hund schläft.",
+        "Dem Hund schläft."
+      ],
+      "answer": "Der Hund schläft.",
+      "hint": "Subjekat 'pas' je u nominativu.",
+      "rule": "Subjekat uvek u nominativu — bez obzira na poziciju u rečenici."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wer kommt? — ___ Frau (f) kommt.",
+      "answer": "Die",
+      "accept": ["die", "Die"],
+      "hint": "Wer? → nominativ; Frau je ženski rod.",
+      "rule": "Pitanje Wer? uvek traži nominativ."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji imenicu sa članom u nominativu",
+      "pairs": [
+        { "left": "___ Vater (m)", "right": "der" },
+        { "left": "___ Mutter (f)", "right": "die" },
+        { "left": "___ Haus (n)", "right": "das" },
+        { "left": "___ Eltern (pl)", "right": "die" }
+      ],
+      "hint": "Setite se: m=der, f=die, n=das, pl=die.",
+      "rule": "Tabela nominativa: der/die/das/die."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Was ist das? — ___ ist ein Apfel (m).",
+      "options": ["Der", "Die", "Das"],
+      "answer": "Das",
+      "hint": "Posle 'das ist' uvek ide nominativ.",
+      "rule": "Konstrukcija 'Das ist + nominativ' za predstavljanje stvari/osoba."
+    },
+    {
+      "type": "fill",
+      "prompt": "___ Tisch (m) ist neu.",
+      "answer": "Der",
+      "accept": ["der", "Der"],
+      "hint": "Tisch je muški, subjekat rečenice.",
+      "rule": "Muški subjekat u nominativu: der."
+    }
+  ]
+}

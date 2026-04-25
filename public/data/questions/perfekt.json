@@ -1,0 +1,99 @@
+{
+  "category": "perfekt",
+  "title": "Perfekat",
+  "intro": "Perfekat: haben/sein + Partizip II. Većina glagola ide sa 'haben'. Sa 'sein' idu glagoli kretanja i promene stanja.",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Ich ___ Pizza gegessen.",
+      "options": ["bin", "habe", "ist"],
+      "answer": "habe",
+      "hint": "essen ide sa haben.",
+      "rule": "Većina glagola koristi 'haben' kao pomoćni glagol."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Er ___ nach Berlin gefahren.",
+      "options": ["hat", "ist", "haben"],
+      "answer": "ist",
+      "hint": "fahren = kretanje → sein.",
+      "rule": "Glagoli kretanja (gehen, fahren, fliegen…) → sein."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir ___ ins Kino gegangen.",
+      "answer": "sind",
+      "accept": ["sind"],
+      "hint": "gehen → sein. wir → sind.",
+      "rule": "gehen, kommen, fahren, laufen, fliegen — sein."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Particip prošli od 'machen'?",
+      "options": ["macht", "gemacht", "machte"],
+      "answer": "gemacht",
+      "hint": "Pravilan glagol: ge + osnova + -t.",
+      "rule": "Slabi glagoli: ge-...-(e)t. machen → gemacht."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Particip prošli od 'gehen'?",
+      "options": ["gegehen", "gegangen", "geganget"],
+      "answer": "gegangen",
+      "hint": "Jak (nepravilan) glagol: gehen → gegangen.",
+      "rule": "Jaki glagoli: ge-...-en sa promenom samoglasnika."
+    },
+    {
+      "type": "fill",
+      "prompt": "Du ___ Deutsch gelernt.",
+      "answer": "hast",
+      "accept": ["hast"],
+      "hint": "lernen sa haben; du → hast.",
+      "rule": "haben: ich habe, du hast, er hat, wir haben…"
+    },
+    {
+      "type": "build",
+      "prompt": "'Ja sam jeo pizzu.'",
+      "words": ["Ich", "habe", "Pizza", "gegessen"],
+      "answer": ["Ich", "habe", "Pizza", "gegessen"],
+      "hint": "Pomoćni na 2. mestu, particip na kraju.",
+      "rule": "Perfekat: pomoćni glagol (2. poz.) + ostatak + Partizip II (kraj)."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji infinitiv sa Partizipom II",
+      "pairs": [
+        { "left": "spielen", "right": "gespielt" },
+        { "left": "lesen", "right": "gelesen" },
+        { "left": "sehen", "right": "gesehen" },
+        { "left": "trinken", "right": "getrunken" }
+      ],
+      "hint": "Slabi: ge-...-t. Jaki: ge-...-en (često promena samoglasnika).",
+      "rule": "lesen → gelesen; sehen → gesehen; trinken → getrunken."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sie ___ einen Brief geschrieben.",
+      "options": ["hat", "ist", "haben"],
+      "answer": "hat",
+      "hint": "schreiben → haben (radnja sa objektom).",
+      "rule": "schreiben uvek sa haben (tranzitivan)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich ___ heute früh aufgestanden.",
+      "answer": "bin",
+      "accept": ["bin"],
+      "hint": "aufstehen = promena stanja → sein.",
+      "rule": "Glagoli promene stanja (aufstehen, einschlafen) → sein."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Particip od 'verstehen'?",
+      "options": ["geverstanden", "verstanden", "verstandent"],
+      "answer": "verstanden",
+      "hint": "Glagoli sa neodvojivim prefiksima (ver-, be-, ent-) NE dobijaju 'ge-'.",
+      "rule": "Bez 'ge-': verstanden, bekommen, entdeckt, erfahren."
+    }
+  ]
+}

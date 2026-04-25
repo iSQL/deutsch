@@ -1,0 +1,83 @@
+{
+  "category": "genitive",
+  "title": "Genitiv",
+  "intro": "Genitiv izražava pripadnost. Pitanje: Wessen? Tabela: des/eines + -(e)s (m,n), der/einer (f), der (pl).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Das ist das Auto ___ Mannes (m).",
+      "options": ["der", "des", "dem"],
+      "answer": "des",
+      "hint": "Genitiv muški: des + imenica dobija -s ili -es.",
+      "rule": "Genitiv (m, n): des + imenica + -s/-es."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Die Tasche ___ Frau (f) ist neu.",
+      "options": ["der", "des", "die"],
+      "answer": "der",
+      "hint": "Ženski rod u genitivu: die → der.",
+      "rule": "Genitiv (f) = der; imenica se NE menja."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Spielzeug ___ Kindes (n) ist kaputt.",
+      "answer": "des",
+      "accept": ["des"],
+      "hint": "Srednji rod genitiva: des, imenica + -es.",
+      "rule": "des Kindes, des Hauses — kratke imenice + -es."
+    },
+    {
+      "type": "fill",
+      "prompt": "Die Bücher ___ Studenten (pl) sind hier.",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "Plural genitiva uvek je der.",
+      "rule": "Genitiv plural: die → der (bez nastavka na imenici)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wegen ___ Wetters bleiben wir zu Hause.",
+      "options": ["der", "des", "dem"],
+      "answer": "des",
+      "hint": "wegen + genitiv; Wetter je srednji.",
+      "rule": "Predlozi sa genitivom: wegen, trotz, während, statt."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji član u genitivu sa rodom",
+      "pairs": [
+        { "left": "muški (m)", "right": "des" },
+        { "left": "ženski (f)", "right": "der" },
+        { "left": "srednji (n)", "right": "des" },
+        { "left": "množina (pl)", "right": "der" }
+      ],
+      "hint": "Genitiv izgleda kao 'der/des/des/der'.",
+      "rule": "Tabela genitiva: des / der / des / der."
+    },
+    {
+      "type": "fill",
+      "prompt": "Trotz ___ Regens gehen wir spazieren.",
+      "answer": "des",
+      "accept": ["des"],
+      "hint": "trotz + genitiv. Regen (m) → des Regens.",
+      "rule": "trotz + genitiv: 'uprkos'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Während ___ Pause essen wir.",
+      "options": ["der", "des", "die"],
+      "answer": "der",
+      "hint": "während + genitiv; Pause (f) → der Pause.",
+      "rule": "während + genitiv: 'tokom'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Der Anfang ___ Films (m) ist spannend.",
+      "answer": "des",
+      "accept": ["des"],
+      "hint": "Genitiv muški: des + Film + -s.",
+      "rule": "Pripadnost izražavamo genitivom: 'početak filma'."
+    }
+  ]
+}

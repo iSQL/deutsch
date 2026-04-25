@@ -1,0 +1,99 @@
+{
+  "category": "adjective-declension",
+  "title": "Deklinacija prideva",
+  "intro": "Pridev menja oblik u zavisnosti od člana. Tri tipa: slaba (uz der/die/das), jaka (bez člana) i mešovita (uz ein/mein).",
+  "questions": [
+    {
+      "type": "mcq",
+      "prompt": "Der ___ Mann arbeitet hier. (alt)",
+      "options": ["alt", "alte", "alten"],
+      "answer": "alte",
+      "hint": "Slaba deklinacija (uz 'der'), nominativ muški → -e.",
+      "rule": "Slaba deklinacija: posle der/die/das, nominativ jednina → -e (m/f/n)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich sehe den ___ Mann. (alt)",
+      "options": ["alte", "alten", "alter"],
+      "answer": "alten",
+      "hint": "Slaba: posle 'den' (akuzativ m), pridev → -en.",
+      "rule": "Slaba deklinacija: u svim padežima osim nom (m/f/n) i akk (f/n) → -en."
+    },
+    {
+      "type": "fill",
+      "prompt": "Die ___ Frau singt schön. (jung)",
+      "answer": "junge",
+      "accept": ["junge"],
+      "hint": "Slaba deklinacija, ženski nominativ → -e.",
+      "rule": "die + pridev + -e (nominativ ženski)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ein ___ Auto ist teuer. (neu)",
+      "options": ["neu", "neue", "neues"],
+      "answer": "neues",
+      "hint": "Mešovita deklinacija. Posle 'ein' (n, nom), pridev preuzima nastavak člana → -es.",
+      "rule": "Mešovita: 'ein' nema nastavak, pa pridev nosi -es (n) ili -er (m)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ein ___ Mann steht dort. (alt)",
+      "options": ["alte", "alten", "alter"],
+      "answer": "alter",
+      "hint": "Mešovita: ein (m, nom) — pridev preuzima -er.",
+      "rule": "ein + pridev + -er za muški nominativ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich trinke ___ Wasser. (kalt) — bez člana",
+      "answer": "kaltes",
+      "accept": ["kaltes"],
+      "hint": "Jaka deklinacija (bez člana): pridev preuzima nastavak člana — n akuzativ → -es.",
+      "rule": "Jaka deklinacija: pridev sam nosi rod/padež. Akuzativ srednji → -es."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mit ___ Freunden gehe ich aus. (gut) — bez člana",
+      "answer": "guten",
+      "accept": ["guten"],
+      "hint": "Jaka, dativ plural → -en.",
+      "rule": "Jaka deklinacija dativ plural: -en."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Die ___ Kinder spielen. (klein)",
+      "options": ["kleine", "kleinen", "kleines"],
+      "answer": "kleinen",
+      "hint": "Slaba, plural sa članom → uvek -en.",
+      "rule": "Sva slaba deklinacija u pluralu = -en."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji oblik prideva sa kontekstom",
+      "pairs": [
+        { "left": "der ___ Mann (alt) — nom m", "right": "alte" },
+        { "left": "ein ___ Auto (neu) — nom n", "right": "neues" },
+        { "left": "kaltes ___ ohne Artikel (Wasser) — akk n", "right": "Wasser" },
+        { "left": "die ___ Kinder (klein) — pl", "right": "kleinen" }
+      ],
+      "hint": "Tip člana određuje deklinaciju.",
+      "rule": "der/die/das → slaba; ein/mein → mešovita; bez člana → jaka."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich habe einen ___ Hund. (groß)",
+      "answer": "großen",
+      "accept": ["großen", "grossen"],
+      "hint": "Mešovita, akuzativ muški → -en.",
+      "rule": "Mešovita akuzativ m: -en (kao slaba)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das ist eine ___ Idee! (gut)",
+      "options": ["gute", "guten", "gutes"],
+      "answer": "gute",
+      "hint": "Mešovita, ženski nominativ → -e.",
+      "rule": "eine + pridev + -e (f, nom)."
+    }
+  ]
+}
