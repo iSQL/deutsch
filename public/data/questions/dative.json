@@ -102,6 +102,426 @@
       "accept": ["dem"],
       "hint": "antworten traži dativ.",
       "rule": "antworten + dativ: 'odgovoriti nekome'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich komme aus ___ Schweiz (f).",
+      "options": ["die", "der", "dem"],
+      "answer": "der",
+      "hint": "aus uvek traži dativ. Ženski rod → der.",
+      "rule": "aus + dativ: poreklo (aus der Türkei, aus der Schweiz)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Nach ___ Schule gehe ich nach Hause.",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "nach + dativ; Schule je ženski rod → der.",
+      "rule": "nach + dativ: posle (nach der Arbeit, nach der Schule)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir fahren zu ___ Bahnhof (m).",
+      "answer": "dem",
+      "accept": ["dem", "zum"],
+      "hint": "zu + dem se često sažima u 'zum'.",
+      "rule": "zu + dem = zum; zu + der = zur (skraćenice)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Sie geht zu ___ Ärztin (f).",
+      "answer": "der",
+      "accept": ["der", "zur"],
+      "hint": "zu + der = zur. Ženski rod → der.",
+      "rule": "zur (zu + der) za žensku osobu/instituciju."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Seit ___ Jahr (n) lerne ich Deutsch.",
+      "options": ["dem", "einem", "ein"],
+      "answer": "einem",
+      "hint": "seit + dativ; neodređeni član srednji rod u dativu → einem.",
+      "rule": "Neodređeni član u dativu: einem (m/n), einer (f)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das Geschenk ist von ___ Oma (f).",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "von uvek traži dativ. Ženski rod → der.",
+      "rule": "von + dativ: 'od' (poreklo, autorstvo)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Außer ___ Bruder (m) kommen alle.",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "außer traži dativ.",
+      "rule": "außer + dativ: 'osim'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Gegenüber ___ Bank (f) ist ein Café.",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "gegenüber traži dativ.",
+      "rule": "gegenüber + dativ: 'preko puta'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Kannst du ___ (ja) helfen?",
+      "answer": "mir",
+      "accept": ["mir"],
+      "hint": "Lična zamenica 'ich' u dativu glasi 'mir'.",
+      "rule": "Lične zamenice u dativu: mir, dir, ihm, ihr, ihm, uns, euch, ihnen."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich gebe ___ (ti) das Buch.",
+      "answer": "dir",
+      "accept": ["dir"],
+      "hint": "'du' u dativu → dir.",
+      "rule": "du → dir u dativu."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das Auto gehört ___ (on).",
+      "options": ["er", "ihn", "ihm"],
+      "answer": "ihm",
+      "hint": "'er' u dativu → ihm.",
+      "rule": "er → ihm; sie (ona) → ihr; es → ihm."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich danke ___ (njoj) für die Hilfe.",
+      "options": ["sie", "ihr", "ihnen"],
+      "answer": "ihr",
+      "hint": "'sie' (ona, jednina) u dativu → ihr.",
+      "rule": "sie (ona) → ihr u dativu."
+    },
+    {
+      "type": "fill",
+      "prompt": "Wir helfen ___ (vama, formalno).",
+      "answer": "Ihnen",
+      "accept": ["Ihnen", "ihnen"],
+      "hint": "Sie (Vi, učtivo) u dativu → Ihnen, sa velikim slovom.",
+      "rule": "Sie (učtivo) → Ihnen; sie (oni) → ihnen."
+    },
+    {
+      "type": "fill",
+      "prompt": "Der Pullover gehört ___ (nama).",
+      "answer": "uns",
+      "accept": ["uns"],
+      "hint": "wir → uns u dativu (i akuzativu).",
+      "rule": "wir → uns; ihr → euch."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wie geht es ___? — Danke, gut.",
+      "options": ["du", "dich", "dir"],
+      "answer": "dir",
+      "hint": "Idiom: 'Wie geht es dir?' uvek dativ.",
+      "rule": "'Wie geht es + dativ' — uvek dativ ('Mir geht es gut.')."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Hemd passt ___ Vater (m) gut.",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "passen (pristajati nekome) traži dativ.",
+      "rule": "passen + dativ: 'pristajati nekome'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Der Kaffee schmeckt ___ Gast (m) nicht.",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "schmecken traži dativ.",
+      "rule": "schmecken + dativ: 'prijati po ukusu'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Glaubst du ___ Lehrerin (f)?",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "glauben + dativ kada veruješ osobi.",
+      "rule": "glauben + dativ (osoba): 'Ich glaube dir.'"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich gratuliere ___ Freund (m) zum Geburtstag.",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "gratulieren traži dativ.",
+      "rule": "gratulieren + dativ: 'čestitati nekome'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Der Hund folgt ___ Kind (n).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "folgen traži dativ.",
+      "rule": "folgen + dativ: 'pratiti nekoga/nešto'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich vertraue ___ Kollegen (pl).",
+      "options": ["die", "den", "der"],
+      "answer": "den",
+      "hint": "vertrauen + dativ; plural → den.",
+      "rule": "vertrauen + dativ: 'verovati nekome'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Mir tut ___ Kopf (m) weh.",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "Pažnja: ovde 'der Kopf' je SUBJEKAT (nominativ), a 'mir' je dativ.",
+      "rule": "wehtun: deo tela = subjekat (nominativ), osoba = dativ ('Mir tut der Kopf weh')."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Hör ___ Lehrer (m) gut zu!",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "zuhören (slušati nekoga) traži dativ.",
+      "rule": "zuhören + dativ: 'pažljivo slušati nekoga'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich bin ___ Nachbarin (f) auf der Straße begegnet.",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "begegnen traži dativ.",
+      "rule": "begegnen + dativ: 'sresti nekoga'."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das ist ___ Kindern (pl) erlaubt.",
+      "options": ["die", "der", "den"],
+      "answer": "den",
+      "hint": "erlauben + dativ; plural u dativu → den + N+n.",
+      "rule": "erlauben + dativ: 'dozvoliti nekome'."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich empfehle ___ Touristen (pl) das Museum.",
+      "answer": "den",
+      "accept": ["den"],
+      "hint": "empfehlen + dativ za osobu, akuzativ za stvar.",
+      "rule": "empfehlen: kome (dativ) — šta (akuzativ)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Sie schenkt ___ Mutter (f) Blumen.",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "schenken: kome (dativ) — šta (akuzativ).",
+      "rule": "Glagoli davanja: kome = dativ, šta = akuzativ."
+    },
+    {
+      "type": "fill",
+      "prompt": "Er schreibt ___ Großvater (m) einen Brief.",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "schreiben: indirektni objekat (kome) u dativu.",
+      "rule": "schreiben + dat. (osobi) + akk. (pismo)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Die Mutter erzählt ___ Kindern (pl) eine Geschichte.",
+      "options": ["die", "der", "den"],
+      "answer": "den",
+      "hint": "erzählen: kome (dativ); plural → den, Kinder → Kindern.",
+      "rule": "Plural u dativu: die → den, imenica + n."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich kaufe ___ Schwester (f) ein Geschenk.",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "kaufen: kome (dativ) — šta (akuzativ).",
+      "rule": "kaufen + dat. (osobi) + akk. (predmet)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Bring ___ Gast (m) bitte einen Tee!",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "bringen: kome (dativ) — šta (akuzativ).",
+      "rule": "bringen + dat. + akk."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Buch liegt auf ___ Tisch (m).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "auf + dativ kada se odgovara na 'Wo?' (gde se nalazi).",
+      "rule": "Wechselpräpositionen + dativ za POZICIJU (Wo?): liegen, stehen, sein."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Die Lampe hängt über ___ Tisch (m).",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "hängen (visi) → Wo? → dativ.",
+      "rule": "über + dativ za poziciju (Wo?)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Die Katze sitzt unter ___ Stuhl (m).",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "sitzen + Wo? → dativ.",
+      "rule": "unter + dativ za poziciju (Wo?)."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Wir wohnen in ___ Stadt (f).",
+      "options": ["die", "der", "den"],
+      "answer": "der",
+      "hint": "wohnen → Wo? → dativ; ženski rod → der.",
+      "rule": "in + dativ za mesto stanovanja (Wo wohnst du?)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Das Bild hängt an ___ Wand (f).",
+      "answer": "der",
+      "accept": ["der"],
+      "hint": "hängen (visi) → Wo? → dativ; Wand je ženski rod.",
+      "rule": "an + dativ za poziciju na vertikalnoj površini."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Vor ___ Haus (n) steht ein Auto.",
+      "options": ["das", "den", "dem"],
+      "answer": "dem",
+      "hint": "stehen + Wo? → dativ; srednji rod → dem.",
+      "rule": "vor + dativ za poziciju (Wo?)."
+    },
+    {
+      "type": "fill",
+      "prompt": "Zwischen ___ Häusern (pl) gibt es einen Park.",
+      "answer": "den",
+      "accept": ["den"],
+      "hint": "zwischen + Wo? → dativ; plural → den, Häuser → Häusern.",
+      "rule": "zwischen + dativ (poz.); plural u dativu uvek dobija -n."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich gehe mit ___ Freund (m) ins Kino.",
+      "options": ["meinen", "meinem", "mein"],
+      "answer": "meinem",
+      "hint": "Posesivni član u dativu m/n → meinem.",
+      "rule": "Dativ posesiva: meinem (m/n), meiner (f), meinen (pl) + n."
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich spreche mit ___ Schwester (f).",
+      "answer": "meiner",
+      "accept": ["meiner"],
+      "hint": "Posesiv ženski rod u dativu → meiner.",
+      "rule": "mein → meiner u dativu ženskog roda."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Er spielt mit ___ Kindern (pl).",
+      "options": ["seine", "seinen", "seinem"],
+      "answer": "seinen",
+      "hint": "Posesiv plural u dativu → seinen + Kindern.",
+      "rule": "Plural posesiv u dativu: seinen/meinen/deinen + N+n."
+    },
+    {
+      "type": "fill",
+      "prompt": "Sie wohnt bei ___ Eltern (pl).",
+      "answer": "ihren",
+      "accept": ["ihren"],
+      "hint": "ihr (njen) plural u dativu → ihren.",
+      "rule": "bei + dativ; plural posesiva: ihren, meinen, deinen…"
+    },
+    {
+      "type": "mcq",
+      "prompt": "Das ist das Auto ___ Bruders. (Ne — koristi dativ kao zamenu za genitiv u govoru: 'von ___ Bruder')",
+      "options": ["der", "den", "dem"],
+      "answer": "dem",
+      "hint": "U govoru se 'von + dativ' koristi umesto genitiva: von dem Bruder = vom Bruder.",
+      "rule": "von + dem = vom (skraćenica). 'Das Auto vom Bruder.'"
+    },
+    {
+      "type": "fill",
+      "prompt": "Ich fahre mit ___ Bus (m) zur Arbeit.",
+      "answer": "dem",
+      "accept": ["dem"],
+      "hint": "mit + dativ za sredstvo prevoza.",
+      "rule": "mit + dativ: mit dem Bus, mit dem Zug, mit dem Auto."
+    },
+    {
+      "type": "build",
+      "prompt": "Sastavi: 'Pišem prijatelju pismo.'",
+      "words": ["Ich", "schreibe", "dem", "Freund", "einen", "Brief"],
+      "answer": ["Ich", "schreibe", "dem", "Freund", "einen", "Brief"],
+      "hint": "Redosled: subj. — glagol — dat. (kome) — akk. (šta).",
+      "rule": "Standardni redosled objekata: dativ pre akuzativa kada su oba imenice."
+    },
+    {
+      "type": "build",
+      "prompt": "Sastavi: 'Pomažem joj.'",
+      "words": ["Ich", "helfe", "ihr"],
+      "answer": ["Ich", "helfe", "ihr"],
+      "hint": "sie (ona) u dativu → ihr.",
+      "rule": "helfen + dativ; sie → ihr."
+    },
+    {
+      "type": "build",
+      "prompt": "Sastavi: 'Putujemo autobusom u Berlin.'",
+      "words": ["Wir", "fahren", "mit", "dem", "Bus", "nach", "Berlin"],
+      "answer": ["Wir", "fahren", "mit", "dem", "Bus", "nach", "Berlin"],
+      "hint": "mit + dativ; nach + ime grada (bez člana).",
+      "rule": "nach + grad/zemlja (bez člana); mit + dativ za prevoz."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji predlog sa značenjem (svi traže dativ)",
+      "pairs": [
+        { "left": "mit", "right": "sa" },
+        { "left": "nach", "right": "posle / u (grad)" },
+        { "left": "aus", "right": "iz" },
+        { "left": "bei", "right": "kod" },
+        { "left": "seit", "right": "od (vremena)" }
+      ],
+      "hint": "Svi ovi predlozi UVEK traže dativ.",
+      "rule": "Predlozi samo sa dativom: mit, nach, aus, bei, von, zu, seit, gegenüber, außer."
+    },
+    {
+      "type": "match",
+      "prompt": "Spoji ličnu zamenicu (nominativ) sa njenim oblikom u dativu",
+      "pairs": [
+        { "left": "ich", "right": "mir" },
+        { "left": "du", "right": "dir" },
+        { "left": "er", "right": "ihm" },
+        { "left": "sie (ona)", "right": "ihr" },
+        { "left": "wir", "right": "uns" },
+        { "left": "ihr", "right": "euch" },
+        { "left": "sie (oni) / Sie", "right": "ihnen / Ihnen" }
+      ],
+      "hint": "Zapamti: er i es imaju isti oblik u dativu — ihm.",
+      "rule": "Lične zamenice u dativu: mir, dir, ihm, ihr, ihm, uns, euch, ihnen."
+    },
+    {
+      "type": "mcq",
+      "prompt": "Ich wohne seit ___ Monat (m) in Wien.",
+      "options": ["einen", "einem", "eines"],
+      "answer": "einem",
+      "hint": "seit + dativ; muški/srednji neodređeni član → einem.",
+      "rule": "Neodređeni član u dativu: einem (m/n), einer (f), bez člana u pluralu."
+    },
+    {
+      "type": "fill",
+      "prompt": "Was kann ich für ___ tun? (formalno: za Vas)",
+      "answer": "Sie",
+      "accept": ["Sie"],
+      "hint": "Pažnja: 'für' traži AKUZATIV, ali Sie u akuzativu = Sie (isto kao nominativ). Ovo je dobar test razlike — nije dativ ovde!",
+      "rule": "Sie (Vi) je isto u nom. i akk.; samo u dativu postaje Ihnen."
     }
   ]
 }
